@@ -6,7 +6,7 @@ import pandas as pd
 from sqlalchemy import create_engine, text
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_URL = os.getenv("DATABASE_URL", "postgresql+psycopg2://beloy:beloy@localhost:5432/insurance")
+DB_URL = os.getenv("DATABASE_URL", "postgresql+psycopg2://partners:partners@localhost:5432/insurance")
 
 
 def main():
