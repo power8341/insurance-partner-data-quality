@@ -7,8 +7,8 @@ jobs:
       postgres:
         image: postgres:16
         env:
-          POSTGRES_USER: beloy
-          POSTGRES_PASSWORD: beloy
+          POSTGRES_USER: partners
+          POSTGRES_PASSWORD: partners
           POSTGRES_DB: insurance
         ports:
           - 5432:5432
