@@ -40,7 +40,7 @@ Loss ratio (claims amount divided by premiums, rejected claims excluded): A 0.58
 
 ## Dashboard (Metabase)
 
-Four cards: policies sold per partner per month, claims count and amount per partner, loss ratio per partner, and rejected records per partner and per check. Setup steps are in [docs/metabase_dashboard.md](docs/metabase_dashboard.md).
+Four cards: policies sold per partner per month, claims count and amount per partner, loss ratio per partner, and rejected records per partner and per check. Setup steps are in ![Metabase dashboard](docs/metabase_dashboard.png).
 
 ## How to run
 
